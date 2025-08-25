@@ -1,0 +1,92 @@
+.createPostPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-color: #e3ecef; /* 背景を淡く */
+}
+
+.postContainer {
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    box-shadow: 0px 12px 15px -5px #777777;
+    max-width: 500px; /* 最大幅を指定 */
+    width: 100%;       /* 画面幅に応じて縮む */
+    box-sizing: border-box;
+}
+
+.postContainer h1 {
+    margin: 0;
+}
+
+.postContainer label {
+    font-weight: bold;
+    color: #333;
+}
+
+.inputPost,
+.postContainer textarea {
+    width: 100%;
+    max-width: 700px; /* 最大幅を広げる */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    padding: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.inputPost:focus,
+.postContainer textarea:focus {
+    border-color: #3d77a5;
+}
+
+.postContainer textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.postButton {
+    padding: 10px;
+    background-color: #3d77a5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.postButton:hover {
+    background-color: #325f82;
+}
+
+.postContainer {
+    max-width: 700px; /* 最大幅を広げる */
+    width: 100%;
+    box-sizing: border-box;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 12px 15px -5px #777777;
+}
+
+.inputPost {
+    display: flex;
+    flex-direction: column; /* 子要素を縦に並べる */
+    gap: 8px;               /* ラベルと入力欄の間隔 */
+}
+
+.inputPost input,
+.inputPost textarea {
+    display: block;   /* 幅100%が効くようにする */
+    width: 100%;      /* 親の幅いっぱい */
+    box-sizing: border-box; /* padding込みで幅を計算 */
+}

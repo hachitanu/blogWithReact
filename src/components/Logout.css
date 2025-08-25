@@ -1,0 +1,49 @@
+.logoutPage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 60px); /* ナビバーの高さ分を引く */
+    background: #f0f4f8; /* 柔らかい背景色 */
+    padding: 20px;
+}
+
+/* 中央の枠 */
+.logoutPage p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.logoutPage > div,
+.logoutPage {
+    flex-direction: column;
+}
+
+/* ボタン */
+.logoutPage button {
+    padding: 10px 20px;
+    background-color: #e53935;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.logoutPage button:hover {
+    background-color: #c62828;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* カード化 */
+.logoutPage {
+    border-radius: 16px;
+    background: #ffffff;
+    padding: 40px 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    max-width: 350px;
+    margin: auto;
+}
